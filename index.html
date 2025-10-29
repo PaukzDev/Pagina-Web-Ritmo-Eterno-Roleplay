@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritmo Eterno Roleplay</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: radial-gradient(circle at 50% 20%, rgba(255,255,0,0.15), transparent 70%),
+                  radial-gradient(circle at 80% 80%, rgba(0,0,255,0.15), transparent 70%),
+                  radial-gradient(circle at 20% 80%, rgba(255,0,0,0.15), transparent 70%),
+                  #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+    header img {
+      width: 260px;
+      animation: pulse 4s infinite alternate;
+      filter: drop-shadow(0 0 15px #ffcc00);
+    }
+    @keyframes pulse {
+      0% { filter: drop-shadow(0 0 10px #ffcc00); }
+      100% { filter: drop-shadow(0 0 25px #00aaff); }
+    }
+    h1 {
+      font-size: 2.4rem;
+      margin-top: 20px;
+      color: #ffcc00;
+      text-shadow: 0 0 10px #ffcc00, 0 0 20px #0055ff;
+    }
+    .btn {
+      display: inline-block;
+      margin: 20px 10px;
+      padding: 12px 26px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #ffcc00, #0055ff, #ff0000);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255,255,255,0.6);
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #ffcc00;
+      text-shadow: 0 0 10px #ffcc00;
+    }
+    .compras {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 20px;
+      width: 260px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(255,255,255,0.3);
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.7);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.9rem;
+    }
+    .credits span {
+      display: block;
+      color: #ffcc00;
+      text-shadow: 0 0 5px #ffcc00;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Ritmo Eterno Roleplay Logo" />
+    <h1>Ritmo Eterno Roleplay</h1>
+    <a href="https://discord.gg/cFa98EZs" class="btn" target="_blank">Entrar al Discord</a>
+    <a href="mailto:wailimar13@gmail.com" class="btn">Correo del Dueño</a>
+  </header>
+
+  <section id="compras">
+    <h2>Zona de Compras</h2>
+    <div class="compras">
+      <div class="card">
+        <h3>VIP NUCITA</h3>
+        <p>Dulce, económico y con estilo.
+Beneficios:💵 Bonificación de $50,000,000 IC🚗 5 carros de concesionario + 2 carros VIP exclusivos</p>
+        <a href="https://discord.gg/cFa98EZs" class="btn">Comprar en Discord</a>
+      </div>
+      <div class="card">
+        <h3>VIP GOLD</h3>
+        <p>Lujo y respeto en un solo paquete.
+Beneficios:🚗 7 carros de concesionario + 4 carros VIP💵 Bonificación de $400,000,000 IC</p>
+        <a href="https://discord.gg/cFa98EZs" class="btn">Comprar en Discord</a>
+      </div>
+      <div class="card">
+        <h3>VIP ETERNOS</h3>
+        <p>El rango máximo. Eres leyenda.
+Beneficios:Bonificación de 💵 $650,000,000 IC.🚗 12 carros de concesionario + 10 carros VIP exclusivos</p>
+        <a href="mailto:wailimar13@gmail.com" class="btn">Solicitar por Correo</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>📧 Correo: <a href="mailto:wailimar13@gmail.com" style="color:#ffcc00;">wailimar13@gmail.com</a></p>
+    <p>💬 Discord: <a href="https://discord.gg/cFa98EZs" style="color:#00aaff;">https://discord.gg/cFa98EZs</a></p>
+  </section>
+
+  <footer>
+    <div class="credits">
+      <h3>Equipo del Servidor</h3>
+      <span>👑 Dueños: 𝐆𝐋𝐈𝐙𝐙𝐘 𝐙𝐀𝐙𝐀 & 𝐓𝐡𝐞𝐍𝐢𝐜𝐤-🇻🇪</span>
+      <span>💻 Programadores: El Paukz & Salsita</span>
+      <span>⚙️ Sub Dueños: El Abuelito & God</span>
+    </div>
+    <p style="margin-top:20px;">© 2025 Ritmo Eterno Roleplay — Comunidad Mela 🇨🇴</p>
+  </footer>
+</body>
+</html>
